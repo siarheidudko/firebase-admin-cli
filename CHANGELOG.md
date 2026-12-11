@@ -1,3 +1,8 @@
+# 1.2.34 / 2026-12-11
+
+### :tada: Enhancements
+- Updated dependencies: firebase-admin
+
 # 1.2.33 / 2026-11-13
 
 ### :tada: Enhancements
