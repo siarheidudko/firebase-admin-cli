@@ -1,3 +1,8 @@
+# 1.2.35 / 2026-12-18
+
+### :tada: Enhancements
+- Updated dependencies: firebase-admin, typescript
+
 # 1.2.34 / 2026-12-11
 
 ### :tada: Enhancements

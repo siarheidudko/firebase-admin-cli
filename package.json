@@ -1,7 +1,7 @@
 {
   "name": "firebase-admin-cli",
   "description": "Cli for firebase project",
-  "version": "1.2.34",
+  "version": "1.2.35",
   "author": "Siarhei Dudko <sergey@dudko.dev>",
   "funding": [
     {
@@ -53,9 +53,9 @@
     "tools"
   ],
   "dependencies": {
-    "firebase-admin": "^14.6.0"
+    "firebase-admin": "^14.7.0"
   },
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
